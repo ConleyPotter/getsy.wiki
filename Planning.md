@@ -53,19 +53,28 @@ MLabs setup
 ### Tuesday night:
 Product Frontend:
 
-1. product index - David
+~1. product index - David~
 2. product show - David
 
 User_auth Frontend:
 
-1. navbar (shopping cart and logout dropdown menu) - Conley
-2. navbar add in categories - Conley
-3. index for product by category - Conley 
+~1. navbar (shopping cart and logout dropdown menu) - Conley~
+~2. navbar add in categories - Conley~
+ 3. index for product by category - Conley
 
 Product backend:
 
-1. Find a product by user - Lisa 
-2. Route for find all products by category - Lisa 
-3. Add categories to the products db - Lisa
-4. Splash
+~1. Find a product by user - Lisa~ 
+~2. Route for find all products by category - Lisa~ 
+ 3. Add categories to the products db - Lisa
+~4. Splash~
+
+Wednesday night:
+
+Product frontend: 
+1. product show - David
+
+1. product index by category - Conley 
+
+1. user profile frontend - Lisa 
 
