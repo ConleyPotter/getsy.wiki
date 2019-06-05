@@ -1,18 +1,37 @@
 Root 
 
 * Api
-NavBar
-(Main component)
-
+  * NavBar
+  * (Main component)
 
 * /
-*** Splash
-*** Login modal
-*** Register modal
+  * Splash
+  * Login modal
+  * Register modal
 
+* /users
+  * User Profile
+  * Listing (product) Create Form
 
 * /products 
-*** Product Index 
+  * Product Index 
 
+* /products/:id
+  * Product Show
 
-* /
+* /products/:id/edit 
+  * Listing (product) Edit Form
+
+* /products/category
+  * Product Index for a category
+
+* /cart/:id
+  * Cart Show
+  * Cart Edit Form
+
+* /products/:product_id/reviews
+  * Review Index for a product
+  * Review Create Form 
+
+* /products/reviews/:id
+  * Review Edit Form
