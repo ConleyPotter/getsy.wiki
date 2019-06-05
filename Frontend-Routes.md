@@ -13,6 +13,9 @@ Root
   * User Profile
   * Listing (product) Create Form
 
+* /users/:user_id/products 
+  * Product Index for a User
+
 * /products 
   * Product Index 
 
