@@ -6,10 +6,10 @@
       "email": "email@email.com",
       "fName": "David",
       "id": "a;sdlfjkas;dfl",
-      "shopping-cart": [
-        "1ofkan4is09af",
-        "1039akek23iks"
-      ],
+      "shopping-cart": {
+        "1ofkan4is09af": 1,
+        "1039akek23iks": 5
+      },
       "imageUrl": "http://123ian3iandif.aws.com"
     }, 
     "isAuthenticated": true,
