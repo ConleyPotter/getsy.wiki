@@ -31,5 +31,6 @@
 #### Reviews 
 * `GET / api/products/:product_id/reviews` - shows all reviews for a product
 * `POST / api/products/:product_id/reviews` - write a new review
-* `PATCH / api/reviews/:id` - edit a review
 * `DELETE / api/reviews/:id` - delete a review
+* `PATCH / api/reviews/:id` - edit a review
+
