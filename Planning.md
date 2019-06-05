@@ -10,11 +10,11 @@ Backend:
 
 ~4. User Login~
 
-5. Login Functionality - David
+~5. Login Functionality - David~
 
-6. Passport setup - David
+~6. Passport setup - David~
 
-7. Validations - David
+~7. Validations - David~
 
 Frontend:
 
@@ -26,7 +26,7 @@ Frontend:
       Styling 
 
 
-Test and Review - Conley
+~Test and Review - Conley~
 
 Deploy to Heroku - Conley
 
@@ -48,9 +48,21 @@ product index
 product show 
 product index for a user
 
-
-
-
 MLabs setup
 
+### Tuesday night:
+Product Frontend:
+product index - David
+product show - David
+
+User_auth Frontend:
+navbar (shopping cart and logout dropdown menu) - Conley
+navbar add in categories - Conley
+index for product by category - Conley 
+
+Product backend:
+Find a product by user - Lisa 
+Route for find all products by category - Lisa 
+Add categories to the products db - Lisa
+Splash
 
