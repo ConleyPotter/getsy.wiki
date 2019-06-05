@@ -23,7 +23,7 @@
 * `PATCH / api/products/:id/edit` - edit a product listing
 
 #### shopping cart
-* `GET / api/cart` - protected route to show all products in the cart
+* `GET / api/cart/:id` - protected route to show all products in the cart
 * `POST / api/cart/:id` - protected route to add to cart
 * `DELETE / api/cart/:id` - protected route to empty a cart
 * `PATCH / api/cart/:id/edit` - update a cart
