@@ -72,9 +72,10 @@ Product backend:
 Wednesday night:
 
 Product frontend: 
-1. product show - David
+1. product show styling - Lisa
+2. product index styling - Lisa
 
 1. product index by category - Conley 
 
-1. user profile frontend - Lisa 
-
+1. user profile frontend - David 
+2. create/edit a listing form (for the profile page) - David
