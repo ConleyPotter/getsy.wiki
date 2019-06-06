@@ -72,10 +72,22 @@ Product backend:
 Wednesday night:
 
 Product frontend: 
-1. product show styling - Lisa
-2. product index styling - Lisa
+~1. product show styling - Lisa~
+~2. product index styling - Lisa~
 
 1. product index by category - Conley 
 
 1. user profile frontend - David 
 2. create/edit a listing form (for the profile page) - David
+
+Thursday night:
+1. product index by category - David
+- create a grid for the category / index product pages
+- redirect when hitting a different category link (redirects the first time, but needs to redirect when clicking a different category from that page)
+
+1. user profile frontend styling - Conley 
+2. create/edit a listing form (for the profile page) - Conley
+
+1. Upload images to s3 - Lisa
+2. Clean up permissions / make it read only to public - Lisa
+3. In the app, make sure each product will render with an image - Lisa
