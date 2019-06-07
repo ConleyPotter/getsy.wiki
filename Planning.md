@@ -106,5 +106,13 @@ Shopping cart would be a sub-document on a User document.
 Shopping cart would be it's own model with basic get/post/delete/patch routes
 Model: owner_id, object_id, quantity
 
+1. User model holds no reference to a shopping cart item at all.
+2. The way we find a user's shopping cart items is by searching all ShoppingCartItems by user_id.
+ * Update/create => if that search returns ShoppingCartItems, we check to see if any of them match the product_id
+ * * if they don't, we create one
+ * * if they do exist, we update
+ * * deleting should be done the same way.
+3. Backend routes are not going to be nested, will just be /cart
+
 Frontend:
 
