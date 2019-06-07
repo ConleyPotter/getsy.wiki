@@ -104,7 +104,7 @@ Product frontend:
 Backend:
 Shopping cart would be a sub-document on a User document.
 Shopping cart would be it's own model with basic get/post/delete/patch routes
-Model: user_id, object_id, quantity
+Model: owner_id, object_id, quantity
 
 Frontend:
 
