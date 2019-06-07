@@ -120,16 +120,16 @@ Frontend:
 
 shopping cart
 * backend
-  - Lisa
+  - Conley
 * frontend + styling
   - David
 
 aws config
-- someone
+- aws - David
 
 create/edit product
-- Conley
+- Lisa
 
 delete product
-* Conley
+* Lisa
 
