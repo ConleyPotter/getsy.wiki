@@ -28,7 +28,7 @@ Root
 * /products/category
   * Product Index for a category
 
-* /cart/:id
+* /user/:user_id/shopping_cart
   * Cart Show
   * Cart Edit Form
 
