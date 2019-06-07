@@ -116,3 +116,20 @@ Model: owner_id, object_id, quantity
 
 Frontend:
 
+#### Weekend?
+
+shopping cart
+* backend
+  - Lisa
+* frontend + styling
+  - David
+
+aws config
+- someone
+
+create/edit product
+- Conley
+
+delete product
+* Conley
+
