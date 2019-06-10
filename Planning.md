@@ -133,3 +133,9 @@ create/edit product
 delete product
 * Lisa
 
+aws 
+ * image upload for both profile and product 
+finish product 
+ * deletion message? (json return message) / test create 
+shopping cart 
+ * frontend state/data from backend 
