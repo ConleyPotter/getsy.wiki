@@ -2,37 +2,23 @@
 // state shape
 {
   "session": {
-    "currentUser": {
+    "user": {
       "email": "email@email.com",
       "fName": "David",
       "id": "a;sdlfjkas;dfl",
-      "shopping-cart": {
-        "1ofkan4is09af": 1,
-        "1039akek23iks": 5
-      },
-      "imageUrl": "http://123ian3iandif.aws.com"
+      "exp": 1560230156,
+      "iat": 1560230156
     }, 
     "isAuthenticated": true,
   },
   "users": {
-    "a;sdlfjkas;dfl": {
+    "user": {
       "email": "email@email.com",
       "fName": "David",
-      "_id": "a;sdlfjkas;dfl",
-      "productIds": [
-        "1ofkan4is09af"
-      ],
-      "imageUrl": "http://123ian3iandif.aws.com"
-    },
-    "asdfie39zjas": {
-      "email": "email2@email.com",
-      "fName": "Lisa",
-      "_id": "asdfie39zjas",
-      "productIds": [
-        "1039akek23iks"
-      ],
-      "imageUrl": "http://123ian3iandif.aws.com"
-    },
+      "id": "a;sdlfjkas;dfl",
+      "exp": 1560230156,
+      "iat": 1560230156
+    }, 
     "10xlane9d": {
       "email": "email1@email.com",
       "fName": "Conley",
@@ -42,23 +28,27 @@
     }
   },
   "products": {
-    "1": {
+    "1ofkan4is09af": {
       "_id": "1ofkan4is09af",
       "Name": "A Cool Product",
       "Description": "A really cool product",
       "Price": 1.05,
       "owner_id": "10xlane9d",
+      "date" : "2019-06-06T21:54:32.006Z",
+      "category": "fruit"
       "reviews": [
         "id1", "id2"
       ],
       "imageUrl": "http://123ian3iandif.aws.com"
     },
-    "2": {
+    "1039akek23iks": {
       "_id": "1039akek23iks",
       "Name": "A Cool Product",
       "Description": "A really cool product",
       "Price": 1.05,
       "owner_id": "10xlane9d",
+      "date" : "2019-06-06T21:54:32.006Z",
+      "category": "fruit"
       "reviews": [
         "12kr4az4ia93", "id4"
       ],
@@ -74,9 +64,6 @@
       "error1",
       "error2"
     ]
-  },
-  "ui": {
-    "modal": "signup"
   },
   "reviews": {
     "1": {
