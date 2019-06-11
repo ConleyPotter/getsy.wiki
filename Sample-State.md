@@ -22,7 +22,7 @@
     "10xlane9d": {
       "email": "email1@email.com",
       "fName": "Conley",
-      "_id": "10xlane9d",
+      "id": "10xlane9d",
       "productIds": [],
       "imageUrl": "http://123ian3iandif.aws.com"
     }
@@ -35,11 +35,11 @@
       "Price": 1.05,
       "owner_id": "10xlane9d",
       "date" : "2019-06-06T21:54:32.006Z",
-      "category": "fruit"
+      "category": "fruit",
+      "imageUrl": "http://123ian3iandif.aws.com",
       "reviews": [
         "id1", "id2"
-      ],
-      "imageUrl": "http://123ian3iandif.aws.com"
+      ]
     },
     "1039akek23iks": {
       "_id": "1039akek23iks",
@@ -48,12 +48,12 @@
       "Price": 1.05,
       "owner_id": "10xlane9d",
       "date" : "2019-06-06T21:54:32.006Z",
-      "category": "fruit"
-      "reviews": [
-        "12kr4az4ia93", "id4"
-      ],
+      "category": "fruit",
       "imageUrl": "http://123ian3iandif.aws.com"
     }
+      "reviews": [
+        "12kr4az4ia93", "id4"
+      ]
   },
   "errors": {
     "session": [
